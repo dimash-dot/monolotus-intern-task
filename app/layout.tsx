@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Динмухаммед Ануарбек — Data & AI",
+  title: "Dinmukhammed Anuarbek — Data & AI",
   description: "Портфолио выпускника Big Data Analysis: ML, данные и AI-разработка",
 };
 

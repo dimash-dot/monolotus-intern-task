@@ -127,7 +127,7 @@ export default function Home() {
             className={`${linkClass} text-sm font-semibold tracking-tight text-slate-100`}
             href="#top"
           >
-            Динмухаммед Ануарбек
+            Dinmukhammed Anuarbek
           </a>
           <div className="grid grid-cols-4 items-center gap-2 text-center text-xs text-slate-400 sm:flex sm:gap-6 sm:text-sm">
             <a className={linkClass} href="#about">
@@ -160,7 +160,7 @@ export default function Home() {
               id="hero-title"
               className="text-[clamp(2.5rem,6vw,4.5rem)] font-semibold leading-tight tracking-tight"
             >
-              <span className="text-accent">Динмухаммед Ануарбек</span>
+              <span className="text-accent">Dinmukhammed Anuarbek</span>
             </h1>
             <p className="mt-6 max-w-[65ch] text-xl leading-relaxed text-slate-200 sm:text-2xl">
               Начинающий AI / data-инженер, который учится быстро и доводит
@@ -194,6 +194,9 @@ export default function Home() {
             className="relative z-10 mx-auto w-full max-w-md lg:mx-0 lg:ml-auto"
           >
             <div className="surface-card rounded-2xl p-6 sm:p-8">
+              <h2 className="mb-3 text-xl font-semibold text-slate-100">
+                Dinmukhammed Anuarbek
+              </h2>
               <p className="font-mono text-xs uppercase tracking-[0.18em] text-slate-400">
                 Выпускник 2026
               </p>
@@ -417,6 +420,7 @@ export default function Home() {
       </main>
 
       <footer className="border-t border-white/10 px-6 py-6 text-center text-sm text-slate-400">
+        <p className="mb-2 font-medium text-slate-300">Dinmukhammed Anuarbek</p>
         Сделано на Next.js и Tailwind CSS с помощью GitHub Copilot.
       </footer>
     </div>
