@@ -38,7 +38,7 @@ const skillGroups = [
       "GitHub",
       "Flask",
       "Jupyter",
-      "Databricks",
+      "Databricks (учебный опыт)",
       "Spark (учебный опыт)",
     ],
   },
@@ -51,15 +51,15 @@ const skillGroups = [
 const strengths = [
   {
     title: "Быстро учусь",
-    description: "освоил Next.js, Git-процесс и деплой, чтобы сделать эту страницу.",
+    description: "Осваиваю Next.js, Git-процесс и деплой, чтобы сделать эту страницу.",
   },
   {
     title: "Довожу до результата",
-    description: "от обучения моделей до рабочего демо.",
+    description: "От обучения моделей до рабочего демо.",
   },
   {
     title: "Дружу с AI",
-    description: "использую AI-инструменты каждый день и всегда проверяю результат сам.",
+    description: "Использую AI-инструменты каждый день и всегда проверяю результат сам.",
   },
 ];
 
@@ -398,6 +398,16 @@ export default function Home() {
                     href="mailto:anuarbek.dimash@gmail.com"
                   >
                     Email: anuarbek.dimash@gmail.com
+                  </a>
+                </li>
+                <li>
+                  <a
+                    className={linkClass}
+                    href="https://t.me/D_Nuar"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Telegram
                   </a>
                 </li>
                 <li>Телефон: 8 776 826 20 06</li>
